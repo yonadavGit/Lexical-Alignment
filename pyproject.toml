@@ -1,0 +1,21 @@
+[project]
+name = "lexical-alignment"
+version = "0.1.0"
+description = "Experiments for English-Latin lexical alignment."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "sentence-transformers",
+    "simalign",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+include = ["lexical_alignment*"]
